@@ -1,8 +1,9 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_modular/flutter_modular.dart';
-import 'modules/app_module.dart';
-import 'modules/app_page.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:http/http.dart' as http;
+
+import 'app.dart';
+import 'data/quote_repository.dart';
 
 void main() {
-  runApp(ModularApp(module: AppModule(), child: const AppPage()));
+  runApp(App(repository: YahooQuoteRepository(client: http.Client())));
 }

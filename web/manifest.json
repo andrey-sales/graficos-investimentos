@@ -1,11 +1,11 @@
 {
-    "name": "guide",
-    "short_name": "guide",
+    "name": "Gráficos de Investimentos",
+    "short_name": "Investimentos",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Guide Test for the new job",
+    "description": "Variação de preço de ativos nos últimos 30 pregões.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
