@@ -25,10 +25,7 @@ class YahooQuoteRepository implements QuoteRepository {
     this._timeout = const Duration(seconds: 15),
   });
 
-  static const _defaultBaseUrl = String.fromEnvironment(
-    'API_BASE_URL',
-    defaultValue: 'https://query2.finance.yahoo.com',
-  );
+  static const _defaultBaseUrl = 'https://query2.finance.yahoo.com';
 
   final http.Client _client;
   final String _baseUrl;
