@@ -23,7 +23,7 @@ Por fim, adicionamos mais um pouco de complexidade e incluimos dois Maps(Objetos
 1 - Objetos de Grafico 1
 2 - Objetos de Grafico 2
 
-![alt text](https://user-images.githubusercontent.com/49326591/212445844-d5fced89-1047-48a4-8155-269acd4670dd.png)
+![alt text](docs/graficos.png)
 
 -------------------------------------------------------------------
 
@@ -49,7 +49,7 @@ Resp: Deu um pouco de trabalho inicialmente, mas os gráficos conseguiram reflet
 
 Resp: Aqui está \o/
 
-![alt text](https://user-images.githubusercontent.com/49326591/212445721-4e48fa65-ea55-4a51-b3ad-95cb3f712a2a.png)
+![alt text](docs/tabela.png)
 
 ----------------------------------------------------------------------
 
